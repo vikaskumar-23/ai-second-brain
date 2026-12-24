@@ -6,3 +6,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Paid product workspace: keep out of the public (MIT) repo
+/inbox-digest-skill/
